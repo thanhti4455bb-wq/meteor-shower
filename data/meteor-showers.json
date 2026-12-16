@@ -1,19 +1,18 @@
 {
-  "lastUpdated": "2026-12-15T18:05:49.414Z",
+  "lastUpdated": "2026-12-16T10:54:25.353Z",
   "currentShower": {
-    "name": "Geminids",
-    "nameCn": "双子座",
-    "peakStart": "2026-12-13",
-    "peakEnd": "2026-12-14",
-    "zhr": "150",
-    "zhrMax": 150,
-    "moonPhase": "Good (Waxing Crescent)",
-    "parentBody": "Asteroid 3200 Phaethon",
-    "wikiLink": "https://en.wikipedia.org/wiki/Geminids",
-    "isFeatured": true
+    "name": "Ursids",
+    "nameCn": "小熊座",
+    "peakStart": "2026-12-22",
+    "peakEnd": "2026-12-23",
+    "zhr": "10",
+    "zhrMax": 10,
+    "moonPhase": "Excellent (Waxing Crescent)",
+    "parentBody": "Comet 8P/Tuttle",
+    "wikiLink": "https://en.wikipedia.org/wiki/Ursids"
   },
-  "currentStatus": "active",
-  "daysUntilPeak": -2,
+  "currentStatus": "upcoming",
+  "daysUntilPeak": 6,
   "allShowers": [
     {
       "name": "Quadrantids",
@@ -26,7 +25,7 @@
       "parentBody": "Asteroid 2003 EH1",
       "wikiLink": "https://en.wikipedia.org/wiki/Quadrantids",
       "peakFormatted": "Jan 3-4",
-      "daysUntil": -711
+      "daysUntil": -712
     },
     {
       "name": "Lyrids",
@@ -39,7 +38,7 @@
       "parentBody": "Comet Thatcher",
       "wikiLink": "https://en.wikipedia.org/wiki/Lyrids",
       "peakFormatted": "Apr 22",
-      "daysUntil": -602
+      "daysUntil": -603
     },
     {
       "name": "Eta Aquariids",
@@ -52,7 +51,7 @@
       "parentBody": "Comet Halley",
       "wikiLink": "https://en.wikipedia.org/wiki/Eta_Aquariids",
       "peakFormatted": "May 6",
-      "daysUntil": -588
+      "daysUntil": -589
     },
     {
       "name": "Perseids",
@@ -65,7 +64,7 @@
       "parentBody": "Comet Swift-Tuttle",
       "wikiLink": "https://en.wikipedia.org/wiki/Perseids",
       "peakFormatted": "Aug 12-13",
-      "daysUntil": -490
+      "daysUntil": -491
     },
     {
       "name": "Orionids",
@@ -78,7 +77,7 @@
       "parentBody": "Comet Halley",
       "wikiLink": "https://en.wikipedia.org/wiki/Orionids",
       "peakFormatted": "Oct 21",
-      "daysUntil": -420
+      "daysUntil": -421
     },
     {
       "name": "Leonids",
@@ -91,7 +90,7 @@
       "parentBody": "Comet Tempel-Tuttle",
       "wikiLink": "https://en.wikipedia.org/wiki/Leonids",
       "peakFormatted": "Nov 17-18",
-      "daysUntil": -393
+      "daysUntil": -394
     },
     {
       "name": "Geminids",
@@ -105,7 +104,7 @@
       "wikiLink": "https://en.wikipedia.org/wiki/Geminids",
       "isFeatured": true,
       "peakFormatted": "Dec 13-14",
-      "daysUntil": -367
+      "daysUntil": -368
     },
     {
       "name": "Ursids",
@@ -118,7 +117,7 @@
       "parentBody": "Comet 8P/Tuttle",
       "wikiLink": "https://en.wikipedia.org/wiki/Ursids",
       "peakFormatted": "Dec 21-22",
-      "daysUntil": -359
+      "daysUntil": -360
     },
     {
       "name": "Quadrantids",
@@ -131,7 +130,7 @@
       "parentBody": "Asteroid 2003 EH1",
       "wikiLink": "https://en.wikipedia.org/wiki/Quadrantids",
       "peakFormatted": "Jan 3-4",
-      "daysUntil": -346
+      "daysUntil": -347
     },
     {
       "name": "Lyrids",
@@ -144,7 +143,7 @@
       "parentBody": "Comet Thatcher",
       "wikiLink": "https://en.wikipedia.org/wiki/Lyrids",
       "peakFormatted": "Apr 22-23",
-      "daysUntil": -237
+      "daysUntil": -238
     },
     {
       "name": "Eta Aquariids",
@@ -157,7 +156,7 @@
       "parentBody": "Comet Halley",
       "wikiLink": "https://en.wikipedia.org/wiki/Eta_Aquariids",
       "peakFormatted": "May 5-6",
-      "daysUntil": -224
+      "daysUntil": -225
     },
     {
       "name": "Perseids",
@@ -171,7 +170,7 @@
       "wikiLink": "https://en.wikipedia.org/wiki/Perseids",
       "isFeatured": true,
       "peakFormatted": "Aug 12-13",
-      "daysUntil": -125
+      "daysUntil": -126
     },
     {
       "name": "Orionids",
@@ -184,7 +183,7 @@
       "parentBody": "Comet Halley",
       "wikiLink": "https://en.wikipedia.org/wiki/Orionids",
       "peakFormatted": "Oct 21-22",
-      "daysUntil": -55
+      "daysUntil": -56
     },
     {
       "name": "Leonids",
@@ -197,7 +196,7 @@
       "parentBody": "Comet Tempel-Tuttle",
       "wikiLink": "https://en.wikipedia.org/wiki/Leonids",
       "peakFormatted": "Nov 17-18",
-      "daysUntil": -28
+      "daysUntil": -29
     },
     {
       "name": "Geminids",
@@ -211,7 +210,7 @@
       "wikiLink": "https://en.wikipedia.org/wiki/Geminids",
       "isFeatured": true,
       "peakFormatted": "Dec 13-14",
-      "daysUntil": -2
+      "daysUntil": -3
     },
     {
       "name": "Ursids",
@@ -224,7 +223,7 @@
       "parentBody": "Comet 8P/Tuttle",
       "wikiLink": "https://en.wikipedia.org/wiki/Ursids",
       "peakFormatted": "Dec 22-23",
-      "daysUntil": 7
+      "daysUntil": 6
     }
   ]
 }
